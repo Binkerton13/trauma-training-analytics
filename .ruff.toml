@@ -1,0 +1,7 @@
+[extend-exclude]
+patterns = [
+  "\\.venv/.*",
+  "notebooks/.*",
+  "data/.*",
+  "dashboards/pages/.*\\.ipynb",
+]

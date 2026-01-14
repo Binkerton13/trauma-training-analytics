@@ -1,0 +1,95 @@
+event_id,cohort_id,module_name,event_type,event_date,planned_duration_hours,is_capstone,instructor_id
+EVT_00001,COH_2025_001,Airway Refresher,lecture,2025-10-17,2,0,INST_4
+EVT_00002,COH_2025_001,Hemorrhage Refresher,simulation,2025-10-18,3,0,INST_16
+EVT_00003,COH_2025_001,Rapid Triage,scenario,2025-10-19,3,0,INST_3
+EVT_00004,COH_2025_001,Refresher Capstone,exam,2025-10-20,4,1,INST_9
+EVT_00005,COH_2025_002,Leadership in Trauma Ops,lecture,2025-04-30,3,0,INST_10
+EVT_00006,COH_2025_002,Decision-Making Under Stress,scenario,2025-05-01,4,0,INST_1
+EVT_00007,COH_2025_002,Team-Based Trauma Simulation,simulation,2025-05-02,5,0,INST_5
+EVT_00008,COH_2025_002,Leadership Capstone,exam,2025-05-03,5,1,INST_8
+EVT_00009,COH_2025_003,Advanced Airway,simulation,2025-02-26,4,0,INST_11
+EVT_00010,COH_2025_003,Complex Hemorrhage,simulation,2025-02-27,4,0,INST_15
+EVT_00011,COH_2025_003,Multi-Casualty Triage,scenario,2025-02-28,4,0,INST_1
+EVT_00012,COH_2025_003,Evac Under Fire,scenario,2025-03-01,5,0,INST_18
+EVT_00013,COH_2025_003,High-Fidelity Simulation,simulation,2025-03-02,6,0,INST_6
+EVT_00014,COH_2025_003,Final Capstone,exam,2025-03-03,5,1,INST_16
+EVT_00015,COH_2025_004,Leadership in Trauma Ops,lecture,2025-05-06,3,0,INST_3
+EVT_00016,COH_2025_004,Decision-Making Under Stress,scenario,2025-05-07,4,0,INST_6
+EVT_00017,COH_2025_004,Team-Based Trauma Simulation,simulation,2025-05-08,5,0,INST_3
+EVT_00018,COH_2025_004,Leadership Capstone,exam,2025-05-09,5,1,INST_14
+EVT_00019,COH_2025_005,Leadership in Trauma Ops,lecture,2025-05-31,3,0,INST_11
+EVT_00020,COH_2025_005,Decision-Making Under Stress,scenario,2025-06-01,4,0,INST_18
+EVT_00021,COH_2025_005,Team-Based Trauma Simulation,simulation,2025-06-02,5,0,INST_3
+EVT_00022,COH_2025_005,Leadership Capstone,exam,2025-06-03,5,1,INST_16
+EVT_00023,COH_2025_006,Mass Casualty Lecture,lecture,2025-11-30,3,0,INST_7
+EVT_00024,COH_2025_006,MCI Triage,scenario,2025-12-01,4,0,INST_11
+EVT_00025,COH_2025_006,MCI Evacuation,scenario,2025-12-02,4,0,INST_13
+EVT_00026,COH_2025_006,MCI Simulation,simulation,2025-12-03,5,0,INST_15
+EVT_00027,COH_2025_006,MCI Capstone,exam,2025-12-04,6,1,INST_14
+EVT_00028,COH_2025_007,Mass Casualty Lecture,lecture,2025-06-19,3,0,INST_17
+EVT_00029,COH_2025_007,MCI Triage,scenario,2025-06-20,4,0,INST_3
+EVT_00030,COH_2025_007,MCI Evacuation,scenario,2025-06-21,4,0,INST_9
+EVT_00031,COH_2025_007,MCI Simulation,simulation,2025-06-22,5,0,INST_19
+EVT_00032,COH_2025_007,MCI Capstone,exam,2025-06-23,6,1,INST_19
+EVT_00033,COH_2025_008,Mass Casualty Lecture,lecture,2025-12-05,3,0,INST_18
+EVT_00034,COH_2025_008,MCI Triage,scenario,2025-12-06,4,0,INST_5
+EVT_00035,COH_2025_008,MCI Evacuation,scenario,2025-12-07,4,0,INST_6
+EVT_00036,COH_2025_008,MCI Simulation,simulation,2025-12-08,5,0,INST_14
+EVT_00037,COH_2025_008,MCI Capstone,exam,2025-12-09,6,1,INST_3
+EVT_00038,COH_2025_009,Airway Management,lecture,2025-08-27,3,0,INST_9
+EVT_00039,COH_2025_009,Hemorrahage Control,simulation,2025-08-28,4,0,INST_8
+EVT_00040,COH_2025_009,Triage,scenario,2025-08-29,4,0,INST_4
+EVT_00041,COH_2025_009,Evacuation,scenario,2025-08-30,4,0,INST_8
+EVT_00042,COH_2025_009,Final Capstone,exam,2025-08-31,5,1,INST_12
+EVT_00043,COH_2025_010,Mass Casualty Lecture,lecture,2025-01-11,3,0,INST_19
+EVT_00044,COH_2025_010,MCI Triage,scenario,2025-01-12,4,0,INST_18
+EVT_00045,COH_2025_010,MCI Evacuation,scenario,2025-01-13,4,0,INST_3
+EVT_00046,COH_2025_010,MCI Simulation,simulation,2025-01-14,5,0,INST_7
+EVT_00047,COH_2025_010,MCI Capstone,exam,2025-01-15,6,1,INST_13
+EVT_00048,COH_2025_011,Airway Management,lecture,2025-08-19,3,0,INST_12
+EVT_00049,COH_2025_011,Hemorrahage Control,simulation,2025-08-20,4,0,INST_19
+EVT_00050,COH_2025_011,Triage,scenario,2025-08-21,4,0,INST_9
+EVT_00051,COH_2025_011,Evacuation,scenario,2025-08-22,4,0,INST_1
+EVT_00052,COH_2025_011,Final Capstone,exam,2025-08-23,5,1,INST_6
+EVT_00053,COH_2025_012,Advanced Airway,simulation,2025-08-29,4,0,INST_10
+EVT_00054,COH_2025_012,Complex Hemorrhage,simulation,2025-08-30,4,0,INST_10
+EVT_00055,COH_2025_012,Multi-Casualty Triage,scenario,2025-08-31,4,0,INST_15
+EVT_00056,COH_2025_012,Evac Under Fire,scenario,2025-09-01,5,0,INST_4
+EVT_00057,COH_2025_012,High-Fidelity Simulation,simulation,2025-09-02,6,0,INST_10
+EVT_00058,COH_2025_012,Final Capstone,exam,2025-09-03,5,1,INST_5
+EVT_00059,COH_2025_013,Leadership in Trauma Ops,lecture,2025-04-27,3,0,INST_12
+EVT_00060,COH_2025_013,Decision-Making Under Stress,scenario,2025-04-28,4,0,INST_13
+EVT_00061,COH_2025_013,Team-Based Trauma Simulation,simulation,2025-04-29,5,0,INST_19
+EVT_00062,COH_2025_013,Leadership Capstone,exam,2025-04-30,5,1,INST_14
+EVT_00063,COH_2025_014,Mass Casualty Lecture,lecture,2025-01-24,3,0,INST_13
+EVT_00064,COH_2025_014,MCI Triage,scenario,2025-01-25,4,0,INST_12
+EVT_00065,COH_2025_014,MCI Evacuation,scenario,2025-01-26,4,0,INST_2
+EVT_00066,COH_2025_014,MCI Simulation,simulation,2025-01-27,5,0,INST_2
+EVT_00067,COH_2025_014,MCI Capstone,exam,2025-01-28,6,1,INST_4
+EVT_00068,COH_2025_015,Airway Refresher,lecture,2025-03-14,2,0,INST_8
+EVT_00069,COH_2025_015,Hemorrhage Refresher,simulation,2025-03-15,3,0,INST_6
+EVT_00070,COH_2025_015,Rapid Triage,scenario,2025-03-16,3,0,INST_16
+EVT_00071,COH_2025_015,Refresher Capstone,exam,2025-03-17,4,1,INST_9
+EVT_00072,COH_2025_016,Leadership in Trauma Ops,lecture,2025-06-16,3,0,INST_15
+EVT_00073,COH_2025_016,Decision-Making Under Stress,scenario,2025-06-17,4,0,INST_4
+EVT_00074,COH_2025_016,Team-Based Trauma Simulation,simulation,2025-06-18,5,0,INST_7
+EVT_00075,COH_2025_016,Leadership Capstone,exam,2025-06-19,5,1,INST_8
+EVT_00076,COH_2025_017,Advanced Airway,simulation,2025-10-06,4,0,INST_3
+EVT_00077,COH_2025_017,Complex Hemorrhage,simulation,2025-10-07,4,0,INST_17
+EVT_00078,COH_2025_017,Multi-Casualty Triage,scenario,2025-10-08,4,0,INST_3
+EVT_00079,COH_2025_017,Evac Under Fire,scenario,2025-10-09,5,0,INST_1
+EVT_00080,COH_2025_017,High-Fidelity Simulation,simulation,2025-10-10,6,0,INST_17
+EVT_00081,COH_2025_017,Final Capstone,exam,2025-10-11,5,1,INST_8
+EVT_00082,COH_2025_018,Airway Refresher,lecture,2025-10-21,2,0,INST_4
+EVT_00083,COH_2025_018,Hemorrhage Refresher,simulation,2025-10-22,3,0,INST_18
+EVT_00084,COH_2025_018,Rapid Triage,scenario,2025-10-23,3,0,INST_16
+EVT_00085,COH_2025_018,Refresher Capstone,exam,2025-10-24,4,1,INST_1
+EVT_00086,COH_2025_019,Airway Refresher,lecture,2025-03-24,2,0,INST_1
+EVT_00087,COH_2025_019,Hemorrhage Refresher,simulation,2025-03-25,3,0,INST_14
+EVT_00088,COH_2025_019,Rapid Triage,scenario,2025-03-26,3,0,INST_17
+EVT_00089,COH_2025_019,Refresher Capstone,exam,2025-03-27,4,1,INST_19
+EVT_00090,COH_2025_020,Mass Casualty Lecture,lecture,2025-10-04,3,0,INST_16
+EVT_00091,COH_2025_020,MCI Triage,scenario,2025-10-05,4,0,INST_4
+EVT_00092,COH_2025_020,MCI Evacuation,scenario,2025-10-06,4,0,INST_17
+EVT_00093,COH_2025_020,MCI Simulation,simulation,2025-10-07,5,0,INST_12
+EVT_00094,COH_2025_020,MCI Capstone,exam,2025-10-08,6,1,INST_11

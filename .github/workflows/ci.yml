@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+
+      - name: Upgrade pip
+        run: python -m pip install --upgrade pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Install dev tooling
+        run: pip install black flake8
+
+      - name: Lint (black)
+        run: black --check .
+
+      - name: Lint (flake8)
+        run: flake8 . --max-line-length=120 || true
+
+      - name: Build SQLite DB and views
+        run: python notebooks/build_database.py
+
+      - name: Validate readiness CSV
+        run: |
+          python - <<'PY'
+          import sys, pathlib, pandas as pd
+          p = pathlib.Path('data/processed/readiness_scores.csv')
+          if not p.exists():
+              print('readiness CSV missing')
+              sys.exit(1)
+          df = pd.read_csv(p)
+          expected = ['trainee_id','performance_score','scenario_proficiency','attendance_rate','consistency_score','readiness_score']
+          missing = [c for c in expected if c not in df.columns]
+          if missing:
+              print('missing columns:', missing)
+              sys.exit(1)
+          print('readiness CSV looks good')
+          PY

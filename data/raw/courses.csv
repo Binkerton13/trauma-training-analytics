@@ -1,0 +1,6 @@
+course_id,course_name,course_level,course_duration,prior_training_required
+C001,Combat Trauma Life Support,Initial,10,0
+C002,Advanced Trauma Simulation Labs,Advanced,5,1
+C003,Tactical Combat Casualty Care,Refresher,3,1
+C004,Mass Casualty Response,Advanced,7,1
+C005,Tactical Trauma for Leaders,Initial,5,0

@@ -1,0 +1,7 @@
+[tool.ruff]
+extend-exclude = [
+  "\\.venv/.*",
+  "notebooks/.*",
+  "data/.*",
+  "dashboards/pages/.*\\.ipynb",
+]

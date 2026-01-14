@@ -14,7 +14,7 @@ repos:
     rev: v0.14.11
     hooks:
       - id: ruff
-        args: ["--fix", "--select=E,F,W,C," ]
+        args: ["--fix", "--select=E,F,W,C"]
 
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0
