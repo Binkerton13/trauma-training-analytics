@@ -1,21 +1,57 @@
-Setup Instructions
+# 📘 Trauma Training Analytics Pipeline
 
+*A synthetic, end‑to‑end analytics engineering project modeling trauma‑training performance, remediation, and readiness scoring.*
+
+---
+
+## 🚀 Quick Start - Launch Options
+
+Choose the method that works best for you:
+
+### **Option 1: Easy Launch (Recommended for Beginners)**
+No terminal or coding experience needed! Just double-click the appropriate launcher for your system:
+
+- **Windows**: Double-click `launch.bat`
+- **Mac**: Double-click `launch.command` (you may need to right-click → Open the first time)
+- **Linux/Any OS with Python**: Double-click `launch.py`
+
+These launchers will automatically:
+- Create a Python virtual environment
+- Install all required dependencies
+- Start the Streamlit dashboard
+- Open it in your default web browser
+
+### **Option 2: Using Make (For Developers)**
+If you have `make` installed:
+
+```bash
 git clone https://github.com/binkerton13/trauma-training-analytics.git
 cd trauma-training-analytics
-
 make setup
 make run
+```
 
+### **Option 3: Using Docker**
+For containerized deployment:
+
+```bash
 docker build -t trauma-training .
 docker run -p 8501:8501 trauma-training
+```
 
-## 🚀 Launch the Dashboard (No Terminal Needed)
+Then open your browser to `http://localhost:8501`
 
-- Windows: double‑click `launch.bat`
-- Mac: double‑click `launch.command`
-- Linux/Any OS: double‑click `launch.py`
+### **Option 4: Manual Installation**
+For advanced users who want full control:
 
+```bash
+git clone https://github.com/binkerton13/trauma-training-analytics.git
+cd trauma-training-analytics
 pip install -r requirements.txt
+streamlit run dashboards/dashboard.py
+```
+
+---
 
 1\. Initial CSV Creation Pipeline (synthetic data generation)
 

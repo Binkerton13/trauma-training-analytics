@@ -24,7 +24,8 @@ pred_path = repo_root / "data" / "processed" / "model_predictions.csv"
 
 if not fi_path.exists() or not pred_path.exists():
     st.warning(
-        "Model output CSVs not found in data/processed. Run the predictive notebooks to generate them."
+        "Model output CSVs not found in data/processed. "
+        "Run the predictive notebooks to generate them."
     )
     st.stop()
 

@@ -40,7 +40,8 @@ readiness = load_or_build_readiness()
 
 if readiness.empty:
     st.warning(
-        "No readiness data available. Run `notebooks/build_database.py` to generate data."
+        "No readiness data available. "
+        "Run `notebooks/build_database.py` to generate data."
     )
 else:
     # Histogram

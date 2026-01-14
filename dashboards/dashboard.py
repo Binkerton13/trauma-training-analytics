@@ -53,7 +53,8 @@ readiness = load_or_build_readiness()
 st.subheader("Overall Readiness Distribution")
 if readiness.empty:
     st.warning(
-        "No readiness data available. Run `notebooks/build_database.py` to generate data."
+        "No readiness data available. "
+        "Run `notebooks/build_database.py` to generate data."
     )
 else:
     st.bar_chart(readiness["readiness_score"])

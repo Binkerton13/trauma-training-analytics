@@ -24,7 +24,8 @@ events_path = repo_root / "data" / "raw" / "training_events.csv"
 
 if not assessments_path.exists() or not events_path.exists():
     st.error(
-        "Required raw CSVs missing. Run `notebooks/build_database.py` to generate raw or processed data."
+        "Required raw CSVs missing. "
+        "Run `notebooks/build_database.py` to generate raw or processed data."
     )
     st.stop()
 
