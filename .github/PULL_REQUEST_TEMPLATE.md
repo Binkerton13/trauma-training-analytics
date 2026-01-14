@@ -2,7 +2,7 @@
 ## Summary
 
 <!-- Link related issue(s) -->
-Closes: 
+Closes:
 
 ## What I did
 -
