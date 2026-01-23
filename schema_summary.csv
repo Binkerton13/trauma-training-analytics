@@ -1,0 +1,11 @@
+filename,column,dtype
+model_feature_importance.csv,feature,object
+model_feature_importance.csv,importance,float64
+model_predictions.csv,actual,float64
+model_predictions.csv,predicted,float64
+readiness_scores.csv,trainee_id,object
+readiness_scores.csv,performance_score,float64
+readiness_scores.csv,scenario_proficiency,float64
+readiness_scores.csv,attendance_rate,float64
+readiness_scores.csv,consistency_score,float64
+readiness_scores.csv,readiness_score,float64

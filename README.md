@@ -1,80 +1,21 @@
-# 📘 Trauma Training Analytics Pipeline
+Setup Instructions
 
-*A synthetic, end‑to‑end analytics engineering project modeling trauma‑training performance, remediation, and readiness scoring.*
-
----
-
-## 🚀 Quick Start - Launch Options
-
-**💡 Don't have Python installed?** See [INSTALL_NO_PYTHON.md](INSTALL_NO_PYTHON.md) for detailed instructions using Docker or GitHub Codespaces.
-
-Choose the method that works best for you:
-
-### **Option 1: Docker (No Python Installation Required!) 🐳**
-**Best for users who don't have Python installed.** Docker packages everything you need in one container.
-
-**Requirements:** [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed
-
-**Easy Double-Click Launch:**
-- **Windows**: Double-click `launch-docker.bat`
-- **Mac/Linux**: Double-click `launch-docker.sh` (or run in terminal)
-
-**Or use one command:**
-```bash
 git clone https://github.com/binkerton13/trauma-training-analytics.git
 cd trauma-training-analytics
-docker-compose up
-```
 
-Then open your browser to `http://localhost:8501`
-
-**Alternative Docker commands:**
-```bash
-# Build and run manually
-docker build -t trauma-training .
-docker run -p 8501:8501 trauma-training
-```
-
----
-
-### **Option 2: Easy Launch with Python (Recommended for Python Users)**
-If you already have Python installed, just double-click the appropriate launcher:
-
-- **Windows**: Double-click `launch.bat`
-- **Mac**: Double-click `launch.command` (you may need to right-click → Open the first time)
-- **Linux**: Double-click `launch.py`
-
-These launchers will automatically:
-- Create a Python virtual environment
-- Install all required dependencies
-- Start the Streamlit dashboard
-- Open it in your default web browser
-
----
-
-### **Option 3: Using Make (For Developers)**
-If you have `make` installed:
-
-```bash
-git clone https://github.com/binkerton13/trauma-training-analytics.git
-cd trauma-training-analytics
 make setup
 make run
-```
 
----
+docker build -t trauma-training .
+docker run -p 8501:8501 trauma-training
 
-### **Option 4: Manual Installation (Advanced Users)**
-For full control over the installation:
+## 🚀 Launch the Dashboard (No Terminal Needed)
 
-```bash
-git clone https://github.com/binkerton13/trauma-training-analytics.git
-cd trauma-training-analytics
+- Windows: double‑click `launch.bat`
+- Mac: double‑click `launch.command`
+- Linux/Any OS: double‑click `launch.py`
+
 pip install -r requirements.txt
-streamlit run dashboards/dashboard.py
-```
-
----
 
 1\. Initial CSV Creation Pipeline (synthetic data generation)
 
